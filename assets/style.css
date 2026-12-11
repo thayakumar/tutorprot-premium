@@ -1,12 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:wght@400;500;600;700;800&family=Kalam:wght@400;700&display=swap');
 
 :root {
-  --board: #102f25;
-  --deep: #0b241c;
-  --ink: #fff9e8;
-  --lime: #d0ef69;
-  --pink: #fa91cd;
-  --paper: #f8f1d9;
+  --board: #1A1A2E;
+  --deep: #12121F;
+  --ink: #FFEEDD;
+  --lime: #E85C20;
+  --pink: #FF00AA;
+  --cyan: #00D4FF;
+  --purple: #6B1B9A;
+  --paper: #FFB347;
   --display: "Bricolage Grotesque";
   --hand: Kalam;
   --body: "DM Sans";
@@ -88,7 +90,7 @@ nav a:hover, .secondary:hover { color: var(--lime); }
   min-height: min(690px, 81vh);
   isolation: isolate;
   background:
-    radial-gradient(ellipse at 75% 53%, color-mix(in srgb, var(--lime) 13%, var(--board)), transparent 56%),
+    radial-gradient(ellipse at 75% 53%, color-mix(in srgb, var(--lime) 18%, var(--board)), transparent 56%), radial-gradient(ellipse at 25% 70%, color-mix(in srgb, var(--cyan) 12%, transparent), transparent 45%),
     linear-gradient(155deg, var(--board), var(--deep));
 }
 .hero::before {
@@ -861,10 +863,10 @@ main > .section:not(:where(#home, #benefits, #teaching-gallery, #trial)) .eyebro
 }
 
 #home, #benefits, #teaching-gallery, #trial {
-  --board: #102f25;
-  --deep: #0b241c;
-  --ink: #fff9e8;
-  --paper: #f8f1d9;
+  --board: #1A1A2E;
+  --deep: #12121F;
+  --ink: #FFEEDD;
+  --paper: #FFB347;
   color: var(--ink);
 }
 #benefits, #trial { color: var(--deep); }
